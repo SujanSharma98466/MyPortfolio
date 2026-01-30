@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="navbar">
+                <h1>Sujan's Portfolio</h1>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <!--Introduction section-->
+        <div class="about-me">About me</div>
+        <section class="section1">
+            <div class="left-section">
+                <div class="introduction">
+                    <p>Hi, I'm <span class="name">Sharma Sujan</span> and I am a passionate <span id="element"></span>
+                    </p>
+                </div>
+                <div class="icons">
+                    <a href="https://www.facebook.com/mesujansharma" target="_blank" title="Facebook"><i
+                            class="fa-brands fa-facebook"></i></a>
+                    <a href="https://www.instagram.com/sujansharma19/" target="_blank" title="Instagram"><i
+                            class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@sujansharma455?_r=1&_t=ZS-93MX6PwH5bE"><i
+                            class="fa-brands fa-tiktok" target="_blank" title="Tiktok"></i></a>
+                    <a href="https://github.com/SujanSharma98466" target="_blank" title="Github"><i
+                            class="fa-brands fa-github"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin" target="_blank" title="Linkedin"></i></a>
+                </div>
+            </div>
+            <div class="right-section"><img src="portfolio.png" alt=""></div>
+        </section>
+
+        <!--skills and profile section-->
+
+        <section class="section2">
+            <div class="profile">
+                <h2>PROFILE</h2>
+                <p>Here are some more info about myself to help you get to know me better.</p>
+                <ul>
+                    <li><i class="fa-solid fa-user"></i>Full Name:<p>Sharma Sujan</p>
+                    </li>
+                    <li><i class="fa-solid fa-calendar"></i>Birth Date:<p>****/09/24</p>
+                    </li>
+                    <li><i class="fa-regular fa-envelope-open"></i>Email: <p>sharmasujan4567@gmail.com</p>
+                    </li>
+                    <li><i class="fa-solid fa-flag"></i>Nationality: <p>Nepalese</p>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="skills">
+                <h2>SKILLS</h2>
+                <p> Skills and their proficiency percentages.</p>
+                <div class="progress-bar">
+                    <p><i class="fa-solid fa-check"></i> HTML</p>
+                    <div class="html">
+                        <div class="html-percentage-bar">90%</div>
+                    </div>
+                    <p><i class="fa-solid fa-check"></i> CSS</p>
+                    <div class="css">
+                        <div class="css-percentage-bar">70%</div>
+                    </div>
+                    <p><i class="fa-solid fa-check"></i>JAVASCRIPT</p>
+                    <div class="javascript">
+                        <div class="javascript-percentage-bar">50%</div>
+                    </div>
+                    <p> <i class="fa-solid fa-check"></i>JAVA</p>
+                    <div class="java">
+                        <div class="java-percentage-bar">40%</div>
+                    </div>
+                    <p><i class="fa-solid fa-check"></i>GITHUB</p>
+                    <div class="github">
+                        <div class="github-percentage-bar">25%</div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="section3">
+            <h3>Explore my work</h3>
+            <p>Some sample projects showcasing my skills and creativity.</p>
+            <div>
+                <a href="https://sujansharma98466.github.io/luminia/" target="_blank"> <img src="luminia.png" class="image-1" alt="project sample" title="Sample Website1,Click to visit"></a>
+                <a href="https://sujansharma98466.github.io/Calculator/" target="_blank"><img src="calculator.jpg" class="image-2" alt="project sample" title="Sample Website2,Click to visit"></a>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- Typing Animation for words -->
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed('#element', {
+            strings: [
+                'Frontend Developer.',
+                'Backend Developer.',
+                'and a Learner.'
+            ],
+            typeSpeed: 50,
+            backSpeed: 40,
+            backDelay: 1200,
+            loop: true
+        });
+    </script>
+
+    <!--Typing Animation for words finished-->
+</body>
+
+</html>

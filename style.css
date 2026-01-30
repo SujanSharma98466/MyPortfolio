@@ -1,0 +1,285 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #181313;
+  color: white;
+}
+.navbar {
+  height: 80px;
+  background-color: #25252e;
+  display: flex;
+  align-items: center;
+}
+.navbar h1 {
+  margin-left: 140px;
+  font-size: 40px;
+}
+.about-me{
+  margin:20px 0 0 140px;
+  font-size: 35px;
+  font-weight: 800;
+}
+.section1 {
+  height: 450px;
+  width: 80%;
+  border: 1px solid;
+border-color: #9d4edd #3a86ff #00f5d4 #ff006e;
+  border-radius: 10px;
+  margin: 30px 0 0 140px;
+  display: flex;
+  gap: 100px;
+  box-shadow:
+  0 0 7px rgba(157, 78, 221, 0.45),
+  0 0 7px rgba(58, 134, 255, 0.35),
+  0 0 7px rgba(0, 245, 212, 0.35),
+  0 0 7px rgba(255, 0, 110, 0.30);
+
+}
+
+.left-section {
+  width: 55%;
+  height: 350px;
+  /* border: 1px solid red; */
+  position: relative;
+}
+.left-section p {
+  margin: 120px 0 0 50px;
+  font-size: 50px;
+  line-height: 70px;
+}
+.left-section p .name {
+  color: rgb(177, 3, 3);
+  font-weight: 600;
+}
+#element {
+  color: rgb(123, 206, 188);
+}
+.icons {
+  font-size: 35px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  position: absolute;
+  bottom: -80px;
+  left: 30%;
+}
+.icons a {
+  text-decoration: none;
+  color: white;
+}
+.icons a i {
+  transition: 2s;
+}
+.fa-facebook:hover {
+  color: rgb(24, 119, 242);
+  transform: translateX(-10px);
+}
+
+.fa-instagram:hover {
+  color: rgb(225, 48, 108);
+  transform: translateY(-10px);
+}
+.fa-tiktok:hover {
+  color: rgb(105, 201, 208);
+  transform: translateY(10px);
+}
+.fa-github:hover {
+  color: rgb(165, 144, 144);
+  transform: translateY(-10px);
+}
+.fa-linkedin:hover {
+  color: rgb(91, 162, 255);
+  transform: translateX(10px);
+}
+
+.right-section {
+  width: 50%;
+}
+.right-section img {    
+  filter: grayscale(100);
+  height: 400px;
+  margin: 30px 0px 50px 230px;
+  /* margin-top: 50px; */
+  border: 1px solid rgb(44, 38, 38);
+  border-radius:70%;        
+  transition: 5s;
+}
+.right-section img:hover {
+  filter: grayscale(0);
+  cursor: pointer;
+}
+/* profile and skills section */
+.section2 {
+  /* padding: 20px; */
+  height: 600px;
+  width: 80%;
+  border: 1px solid;
+  border-radius: 10px;
+  border-color: #ff4500 #00b4d8 #90dbf4 #ffd166;
+
+  margin: 100px 0 50px 140px;
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  box-shadow: 0px 0px 30px rgba(5, 177, 20, 0.25);
+  position: absolute;
+  top: 600px;
+}
+.profile {
+  width: 50%;
+  /* background-color: red; */
+  font-size: 25px;
+}
+.skills {
+  width: 50%;
+  /* background-color: #0fc044; */
+  font-size: 25px;
+}
+ .profile h2{
+    margin:30px 0 10px 50px;
+}
+.profile p{
+    margin: 0 0 0 50px;
+}
+.skills h2{
+    margin:30px 0 10px 0px;
+}
+
+.profile ul{
+    margin: 50px 0 0 50px;
+    list-style: none;
+}
+.profile ul li{
+    margin: 50px 0 20px 0;
+}
+.profile ul li p{
+    color: rgb(168, 209, 148);
+     text-decoration: underline;
+    text-decoration-color: #af0b42;
+    text-underline-offset: 6px;
+}
+.profile ul li i{
+    margin: 0 10px 0 0 ;
+    color: #af0b42;
+}
+.progress-bar{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 80px 0 0 0;
+    font-size: 20px;
+    font-weight: 700;
+}
+.html,.css,.javascript,.java,.github{
+    width: 450px;
+    height: 25px;
+    background-color: #fff;
+    color: #181313;
+    border-radius: 5px;
+}
+
+
+   
+
+.html-percentage-bar{
+ height: 100%;
+ width: 90%;
+    background-color: #af0b42;
+    border-radius: 5px 0 0 5px;
+    text-align: center;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.css-percentage-bar{
+  height: 100%;
+ width: 70%;
+    background-color: #af0b42;
+    border-radius: 5px 0 0 5px;
+    text-align: center;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 400;
+}
+.javascript-percentage-bar{
+  height: 100%;
+ width: 50%;
+    background-color: #af0b42;
+    border-radius: 5px 0 0 5px;
+    text-align: center;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.java-percentage-bar{
+  height: 100%;
+ width: 40%;
+    background-color:#af0b42;
+    border-radius: 5px 0 0 5px;
+    text-align: center;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 400;
+}
+.github-percentage-bar{
+ height: 100%;
+ width: 25%;
+    background-color: #af0b42;
+    border-radius: 5px 0 0 5px;
+    text-align: center;
+    color: #fff;
+    font-size: 20px;
+   font-weight: 400;
+}
+
+.section3{
+   height: 500px;
+  width: 80%;
+  border: 1px solid;
+border-color: #9d4edd #3a86ff #00f5d4 #ff006e;
+  border-radius: 10px;
+  margin: 750px 0 20px 140px;
+  /* position: absolute; */
+  top: 800px;
+  /* display: flex; */
+  gap: 100px;
+  box-shadow:
+  0 0 7px rgba(157, 78, 221, 0.45),
+  0 0 7px rgba(58, 134, 255, 0.35),
+  0 0 7px rgba(0, 245, 212, 0.35),
+  0 0 7px rgba(255, 0, 110, 0.30);
+}
+.section3 h3{
+  font-size: 35px;
+  margin: 20px 0 0 40px;
+}
+
+.section3 p{
+   font-size: 25px;
+    margin: 10px 0 0 40px;
+}
+
+
+.section3 div img{
+  height: 320px;
+  margin-top: 40px;
+  border-radius: 25px;
+  transition: 0.5s ease-in;
+}
+.section3 div img:hover{
+  transform: scale(1.03);
+}
+.section3 div .image-1{
+  margin-left: 200px;
+}
+.section3 div .image-2{
+  margin-left: 250px;
+}
+
+
+
